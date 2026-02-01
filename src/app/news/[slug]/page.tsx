@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
-import { newsArticles } from '@/lib/news-data';
+import { getAllArticlesForStaticParams, getArticle } from '@/lib/api';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { format } from 'date-fns';
@@ -13,13 +13,14 @@ interface ArticlePageProps {
 }
 
 export async function generateStaticParams() {
-  return newsArticles.map((article) => ({
+  const articles = await getAllArticlesForStaticParams();
+  return articles.map((article) => ({
     slug: article.slug,
   }));
 }
 
 export default async function ArticlePage({ params }: ArticlePageProps) {
-  const article = newsArticles.find((a) => a.slug === params.slug);
+  const article = await getArticle(params.slug);
 
   if (!article) {
     notFound();

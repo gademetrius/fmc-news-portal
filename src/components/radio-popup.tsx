@@ -1,22 +1,31 @@
 'use client';
 
-import { useState } from 'react';
-import { newsArticles } from '@/lib/news-data';
+import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Radio, X, ChevronUp, ChevronDown } from 'lucide-react';
 import { TextToSpeech } from './text-to-speech';
+import type { NewsArticle } from '@/lib/types';
+import { getRadioArticle } from '@/lib/api';
+import { Skeleton } from './ui/skeleton';
 
 export function RadioPopup() {
   const [isOpen, setIsOpen] = useState(true);
   const [isMinimized, setIsMinimized] = useState(false);
+  const [radioArticle, setRadioArticle] = useState<NewsArticle | undefined>();
+  const [isLoading, setIsLoading] = useState(true);
 
-  const radioArticle = newsArticles.find(a => a.category === 'Radio');
+  useEffect(() => {
+    const fetchArticle = async () => {
+      setIsLoading(true);
+      const article = await getRadioArticle();
+      setRadioArticle(article);
+      setIsLoading(false);
+    };
 
-  if (!radioArticle) {
-    return null;
-  }
-  
+    fetchArticle();
+  }, []);
+
   if (!isOpen) {
       return (
           <div className="fixed bottom-4 right-4 z-50">
@@ -46,8 +55,22 @@ export function RadioPopup() {
         </CardHeader>
         {!isMinimized && (
           <CardContent className="p-3 pt-0">
-            <p className="text-sm font-semibold mb-2 line-clamp-2">{radioArticle.title}</p>
-            <TextToSpeech textToSpeak={`${radioArticle.title}. ${radioArticle.body}`} />
+            {isLoading ? (
+              <div className="space-y-2">
+                <Skeleton className="h-4 w-full" />
+                <Skeleton className="h-4 w-3/4" />
+                <div className="pt-2">
+                  <Skeleton className="h-9 w-[120px]" />
+                </div>
+              </div>
+            ) : radioArticle ? (
+              <>
+                <p className="text-sm font-semibold mb-2 line-clamp-2">{radioArticle.title}</p>
+                <TextToSpeech textToSpeak={`${radioArticle.title}. ${radioArticle.body}`} />
+              </>
+            ) : (
+              <p className="text-sm text-muted-foreground">Conteúdo da rádio não disponível.</p>
+            )}
           </CardContent>
         )}
       </Card>
