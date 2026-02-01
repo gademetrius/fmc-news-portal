@@ -1,11 +1,17 @@
 import { newsArticles } from '@/lib/news-data';
 import { NewsList } from '@/components/news-list';
+import { FeaturedNewsCarousel } from '@/components/featured-news-carousel';
 
 export default function Home() {
-  // In a real app, you would fetch this data from an API
-  const articles = newsArticles;
+  const articles = newsArticles.sort((a, b) => new Date(b.publicationDate).getTime() - new Date(a.publicationDate).getTime());
+  
+  const featuredArticles = articles.slice(0, 5);
+  const otherArticles = articles.slice(5);
 
   return (
-    <NewsList articles={articles} />
+    <>
+      <FeaturedNewsCarousel articles={featuredArticles} />
+      <NewsList articles={otherArticles} title="More News" />
+    </>
   );
 }

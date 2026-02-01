@@ -20,9 +20,10 @@ const categories: NewsCategory[] = ['Politics', 'Local', 'Culture', 'Events', 'R
 
 interface NewsListProps {
   articles: NewsArticle[];
+  title?: string;
 }
 
-export function NewsList({ articles }: NewsListProps) {
+export function NewsList({ articles, title = "All News" }: NewsListProps) {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<NewsCategory | null>(null);
 
@@ -46,16 +47,19 @@ export function NewsList({ articles }: NewsListProps) {
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
       <div className="mb-8 space-y-6">
-        <div className="relative">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-          <Input
-            type="search"
-            placeholder="Search for news..."
-            className="pl-10 w-full md:w-1/2 lg:w-1/3 text-base"
-            value={searchTerm}
-            onChange={(e) => setSearchTerm(e.target.value)}
-            aria-label="Search for news"
-          />
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <h2 className="text-3xl font-headline font-bold">{title}</h2>
+          <div className="relative md:w-1/2 lg:w-1/3">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+            <Input
+              type="search"
+              placeholder="Search in this section..."
+              className="pl-10 w-full text-base"
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              aria-label="Search for news"
+            />
+          </div>
         </div>
         <div className="flex flex-wrap gap-2">
           <Button
@@ -83,7 +87,7 @@ export function NewsList({ articles }: NewsListProps) {
       </div>
       
       {filteredArticles.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
           {filteredArticles.map((article) => {
             const image = getImage(article.imageId);
             return image ? <NewsCard key={article.id} article={article} image={image} /> : null;

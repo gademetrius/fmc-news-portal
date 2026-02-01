@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { Header } from '@/components/header';
+import { RadioPopup } from '@/components/radio-popup';
 
 export const metadata: Metadata = {
   title: 'FMC News Revamp',
@@ -30,6 +31,7 @@ export default function RootLayout({
             <p>&copy; {new Date().getFullYear()} FMC News. All Rights Reserved.</p>
           </div>
         </footer>
+        <RadioPopup />
         <Toaster />
       </body>
     </html>

@@ -24,16 +24,16 @@ export function NewsCard({ article, image }: NewsCardProps) {
             data-ai-hint={image.imageHint}
           />
         </div>
-        <div className="flex flex-col flex-grow p-4">
-          <Badge variant="secondary" className="mb-2 self-start bg-accent/20 text-accent-foreground">{article.category}</Badge>
-          <CardTitle className="font-headline text-lg leading-tight mb-2 line-clamp-2">
+        <div className="flex flex-col flex-grow p-3">
+          <Badge variant="secondary" className="mb-1 self-start bg-accent/20 text-accent-foreground text-xs">{article.category}</Badge>
+          <CardTitle className="font-headline text-base font-bold leading-tight mb-1 line-clamp-2">
             {article.title}
           </CardTitle>
-          <p className="text-muted-foreground text-sm line-clamp-3 mb-4 flex-grow">
+          <p className="text-muted-foreground text-xs line-clamp-2 mb-2 flex-grow">
             {article.body}
           </p>
-          <div className="text-sm text-muted-foreground mt-auto">
-            <p>{format(new Date(article.publicationDate), 'MMMM d, yyyy')}</p>
+          <div className="text-xs text-muted-foreground mt-auto">
+            <p>{format(new Date(article.publicationDate), 'MMM d, yyyy')}</p>
           </div>
         </div>
       </Card>
