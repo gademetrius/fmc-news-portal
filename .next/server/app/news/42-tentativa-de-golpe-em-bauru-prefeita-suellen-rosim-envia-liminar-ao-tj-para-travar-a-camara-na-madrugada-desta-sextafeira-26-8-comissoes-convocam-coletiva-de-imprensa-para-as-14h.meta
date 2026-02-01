@@ -1,0 +1,7 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/news/layout,_N_T_/news/[slug]/layout,_N_T_/news/[slug]/page,_N_T_/news/42-tentativa-de-golpe-em-bauru-prefeita-suellen-rosim-envia-liminar-ao-tj-para-travar-a-camara-na-madrugada-desta-sextafeira-26-8-comissoes-convocam-coletiva-de-imprensa-para-as-14h"
+  }
+}

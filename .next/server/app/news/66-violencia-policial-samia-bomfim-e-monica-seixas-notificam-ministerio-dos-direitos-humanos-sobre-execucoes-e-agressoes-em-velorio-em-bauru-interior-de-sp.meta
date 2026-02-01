@@ -1,0 +1,7 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/news/layout,_N_T_/news/[slug]/layout,_N_T_/news/[slug]/page,_N_T_/news/66-violencia-policial-samia-bomfim-e-monica-seixas-notificam-ministerio-dos-direitos-humanos-sobre-execucoes-e-agressoes-em-velorio-em-bauru-interior-de-sp"
+  }
+}

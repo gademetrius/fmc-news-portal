@@ -2,7 +2,9 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { Header } from '@/components/header';
-import { RadioPopup } from '@/components/radio-popup';
+import { Footer } from '@/components/footer'; // Import the Footer
+import { RadioProvider } from '@/context/RadioContext'; // Import the provider
+import { RadioPlayer } from '@/components/radio-player'; // This will be the visual player
 
 export const metadata: Metadata = {
   title: 'FMC News Revamp',
@@ -22,17 +24,19 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Archivo:wght@400;700&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased flex flex-col min-h-screen bg-background">
-        <Header />
-        <main className="flex-grow">
-          {children}
-        </main>
-        <footer className="bg-primary text-primary-foreground mt-auto py-6">
-          <div className="container mx-auto text-center text-sm text-muted-foreground">
-            <p>&copy; {new Date().getFullYear()} FMC News. All Rights Reserved.</p>
-          </div>
-        </footer>
-        <RadioPopup />
-        <Toaster />
+        {/* Wrap the application with the RadioProvider */}
+        <RadioProvider>
+          <Header />
+          <main className="flex-grow">
+            {children}
+          </main>
+          <Footer /> {/* Add the Footer component here */}
+          
+          {/* The visual player is now also inside the provider */}
+          <RadioPlayer />
+          <Toaster />
+
+        </RadioProvider>
       </body>
     </html>
   );

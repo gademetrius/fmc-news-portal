@@ -1,0 +1,5 @@
+{
+  "/noticias/[category]/[slug]/page": "app/noticias/[category]/[slug]/page.js",
+  "/noticias/[category]/page": "app/noticias/[category]/page.js",
+  "/page": "app/page.js"
+}

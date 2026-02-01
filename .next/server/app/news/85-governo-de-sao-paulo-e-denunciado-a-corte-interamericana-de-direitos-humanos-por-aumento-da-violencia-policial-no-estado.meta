@@ -1,0 +1,7 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/news/layout,_N_T_/news/[slug]/layout,_N_T_/news/[slug]/page,_N_T_/news/85-governo-de-sao-paulo-e-denunciado-a-corte-interamericana-de-direitos-humanos-por-aumento-da-violencia-policial-no-estado"
+  }
+}

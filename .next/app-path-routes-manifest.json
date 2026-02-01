@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/radio/route": "/api/radio",
+  "/api/scrape/route": "/api/scrape",
+  "/favicon.ico/route": "/favicon.ico",
+  "/category/[categoryName]/page": "/category/[categoryName]",
+  "/contato/page": "/contato",
+  "/equipe/page": "/equipe",
+  "/eventos/page": "/eventos",
+  "/noticias/[category]/[slug]/page": "/noticias/[category]/[slug]",
+  "/noticias/[category]/page": "/noticias/[category]",
+  "/page": "/",
+  "/podcasts/page": "/podcasts",
+  "/politica-de-privacidade/page": "/politica-de-privacidade",
+  "/programacao/page": "/programacao",
+  "/sobre/page": "/sobre",
+  "/termos-de-servico/page": "/termos-de-servico",
+  "/news/[slug]/page": "/news/[slug]"
+}

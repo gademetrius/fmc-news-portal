@@ -1,11 +1,9 @@
-export type NewsCategory = 'Politics' | 'Local' | 'Culture' | 'Events' | 'Radio';
-
 export interface NewsArticle {
-  id: string;
   slug: string;
   title: string;
+  url: string;
+  imageUrl: string;
   body: string;
-  publicationDate: string; // ISO 8601 format
-  category: NewsCategory;
-  imageId: string;
+  publicationDate: string;
+  category: string;
 }

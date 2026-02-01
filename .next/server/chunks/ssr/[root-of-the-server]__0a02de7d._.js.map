@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///home/user/studio/src/app/podcasts/page.tsx"],"sourcesContent":["\nexport default function PodcastsPage() {\n    return (\n        <div className=\"container mx-auto px-4 py-8\">\n            <h1 className=\"text-3xl font-bold mb-8\">Podcasts</h1>\n            <p>Em breve, você encontrará nossos podcasts aqui.</p>\n        </div>\n    );\n}\n"],"names":[],"mappings":";;;;;;AACe,SAAS;IACpB,qBACI,8OAAC;QAAI,WAAU;;0BACX,8OAAC;gBAAG,WAAU;0BAA0B;;;;;;0BACxC,8OAAC;0BAAE;;;;;;;;;;;;AAGf","debugId":null}}]
+}
