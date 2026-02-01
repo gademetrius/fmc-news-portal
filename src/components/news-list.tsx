@@ -83,7 +83,7 @@ export function NewsList({ articles }: NewsListProps) {
       </div>
       
       {filteredArticles.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="flex flex-col gap-6">
           {filteredArticles.map((article) => {
             const image = getImage(article.imageId);
             return image ? <NewsCard key={article.id} article={article} image={image} /> : null;
