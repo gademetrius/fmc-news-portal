@@ -20,7 +20,7 @@ export function RadioPopup() {
   if (!isOpen) {
       return (
           <div className="fixed bottom-4 right-4 z-50">
-              <Button onClick={() => setIsOpen(true)} size="icon" className="rounded-full h-14 w-14 shadow-lg">
+              <Button onClick={() => setIsOpen(true)} size="icon" className="h-14 w-14">
                   <Radio className="h-6 w-6" />
               </Button>
           </div>
@@ -29,7 +29,7 @@ export function RadioPopup() {
 
   return (
     <div className="fixed bottom-4 right-4 z-50">
-      <Card className="w-80 shadow-2xl">
+      <Card className="w-80 border-2 border-primary">
         <CardHeader className="flex flex-row items-center justify-between p-3 space-y-0">
           <div className="flex items-center gap-2">
             <Radio className="h-5 w-5 text-accent-foreground" />

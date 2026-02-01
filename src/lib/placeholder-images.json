@@ -2,57 +2,57 @@
   "placeholderImages": [
     {
       "id": "news-1",
-      "description": "Abstract political building",
-      "imageUrl": "https://images.unsplash.com/photo-1762423846184-855f50a1368d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb2xpdGljcyUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2OTk2MDcwMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "politics building"
+      "description": "Graffiti on a wall",
+      "imageUrl": "https://images.unsplash.com/photo-1531876472923-32318a419c8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmFmZml0aSUyMHdhbGx8ZW58MHx8fHwxNzE3Nzk5ODg4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "graffiti wall"
     },
     {
       "id": "news-2",
-      "description": "City street view",
-      "imageUrl": "https://images.unsplash.com/photo-1673984079540-b4debdd8a809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2NhbCUyMHN0cmVldHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "local street"
+      "description": "View of a Brazilian favela",
+      "imageUrl": "https://images.unsplash.com/photo-1543160322-95982110a202?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXZlbGElMjBicmF6aWx8ZW58MHx8fHwxNzE3Nzk5OTM0fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "favela brazil"
     },
     {
       "id": "news-3",
-      "description": "Art gallery",
-      "imageUrl": "https://images.unsplash.com/photo-1637750876452-a72173d60ff5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjdWx0dXJlJTIwYXJ0fGVufDB8fHx8MTc2OTk2MDcwMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "culture art"
+      "description": "People practicing capoeira in a roda",
+      "imageUrl": "https://images.unsplash.com/photo-1599497589203-9c8a183e87c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXBvZWlyYSUyMHJvZGF8ZW58MHx8fHwxNzE3Nzk5OTYwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "capoeira roda"
     },
     {
       "id": "news-4",
-      "description": "Crowd at a music concert",
-      "imageUrl": "https://images.unsplash.com/photo-1572265378468-61882cf551f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxldmVudHMlMjBjb25jZXJ0fGVufDB8fHx8MTc2OTk2MDcwMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "events concert"
+      "description": "A crowd at a street party or music festival",
+      "imageUrl": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlZXQlMjBwYXJ0eXxlbnwwfHx8fDE3MTgwMDAwMTB8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "street party"
     },
     {
       "id": "news-5",
-      "description": "Vintage radio",
-      "imageUrl": "https://images.unsplash.com/photo-1683189400209-a076d6c375b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyYWRpbyUyMHZpbnRhZ2V8ZW58MHx8fHwxNzY5OTYwNzAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "radio vintage"
+      "description": "A vintage boombox with graffiti in the background",
+      "imageUrl": "https://images.unsplash.com/photo-1517093952334-845c4779313a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29tYm94JTIwZ3JhZmZpdGl8ZW58MHx8fHwxNzE4MDAwMDM3fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "boombox graffiti"
     },
     {
       "id": "news-6",
-      "description": "Local market scene",
-      "imageUrl": "https://images.unsplash.com/photo-1609767768775-30f9e0319f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsb2NhbCUyMG1hcmtldHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "local market"
+      "description": "A street market in Brazil",
+      "imageUrl": "https://images.unsplash.com/photo-1620912189895-1563a6503c80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxB street market in Brazil&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "brazil market"
     },
     {
       "id": "news-7",
-      "description": "Politician giving a speech",
-      "imageUrl": "https://images.unsplash.com/photo-1760823259188-6ff84558228e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb2xpdGljcyUyMHNwZWVjaHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "politics speech"
+      "description": "A protest in Brazil",
+      "imageUrl": "https://images.unsplash.com/photo-1574717091414-06765b1614e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm90ZXN0JTIwYnJhemlsfGVufDB8fHx8MTcxODAwMDEzNHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "protest brazil"
     },
     {
       "id": "news-8",
-      "description": "Theatre stage",
-      "imageUrl": "https://images.unsplash.com/photo-1765062165339-51b64cd809f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjdWx0dXJlJTIwdGhlYXRyZXxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "culture theatre"
+      "description": "A street performer playing music",
+      "imageUrl": "https://images.unsplash.com/photo-1605051978255-705884a44111?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlZXQlMjBwZXJmb3JtZXJ8ZW58MHx8fHwxNzE4MDAwMTYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "street performer"
     },
     {
       "id": "news-9",
-      "description": "Festival celebration",
-      "imageUrl": "https://images.unsplash.com/photo-1645125631363-01b5ea443de6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxldmVudHMlMjBmZXN0aXZhbHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "events festival"
+      "description": "A Brazilian carnaval block party",
+      "imageUrl": "https://images.unsplash.com/photo-1519699119295-494115da27e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJuYXZhbCUyMGJyYXppbHxlbnwwfHx8fDE3MTgwMDAxODZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "carnaval brazil"
     }
   ]
 }

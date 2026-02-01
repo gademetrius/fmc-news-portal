@@ -45,7 +45,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       </header>
 
       {image && (
-        <div className="relative aspect-video w-full overflow-hidden rounded-lg mb-8 shadow-lg">
+        <div className="relative aspect-video w-full overflow-hidden mb-8 border-2 border-primary">
           <Image
             src={image.imageUrl}
             alt={image.description}

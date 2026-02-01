@@ -65,7 +65,7 @@ export function NewsList({ articles, title = "All News" }: NewsListProps) {
           <Button
             variant={selectedCategory === null ? 'default' : 'secondary'}
             onClick={() => setSelectedCategory(null)}
-            className="rounded-full"
+            className="rounded-none"
           >
             All
           </Button>
@@ -76,7 +76,7 @@ export function NewsList({ articles, title = "All News" }: NewsListProps) {
                 key={category}
                 variant={selectedCategory === category ? 'default' : 'secondary'}
                 onClick={() => setSelectedCategory(category)}
-                className="rounded-full"
+                className="rounded-none"
               >
                 <Icon className="mr-2 h-4 w-4" />
                 {category}

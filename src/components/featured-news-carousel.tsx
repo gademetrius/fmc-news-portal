@@ -47,7 +47,7 @@ export function FeaturedNewsCarousel({ articles }: FeaturedNewsCarouselProps) {
               <CarouselItem key={article.id} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
                   <Link href={`/news/${article.slug}`} className="group block h-full">
-                    <Card className="h-full overflow-hidden">
+                    <Card className="h-full overflow-hidden border-2 border-primary">
                         <div className="relative aspect-video w-full">
                             <Image
                                 src={image.imageUrl}
