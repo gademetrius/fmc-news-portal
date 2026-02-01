@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "news-1",
+      "description": "Abstract political building",
+      "imageUrl": "https://images.unsplash.com/photo-1762423846184-855f50a1368d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb2xpdGljcyUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2OTk2MDcwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "politics building"
+    },
+    {
+      "id": "news-2",
+      "description": "City street view",
+      "imageUrl": "https://images.unsplash.com/photo-1673984079540-b4debdd8a809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2NhbCUyMHN0cmVldHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "local street"
+    },
+    {
+      "id": "news-3",
+      "description": "Art gallery",
+      "imageUrl": "https://images.unsplash.com/photo-1637750876452-a72173d60ff5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjdWx0dXJlJTIwYXJ0fGVufDB8fHx8MTc2OTk2MDcwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "culture art"
+    },
+    {
+      "id": "news-4",
+      "description": "Crowd at a music concert",
+      "imageUrl": "https://images.unsplash.com/photo-1572265378468-61882cf551f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxldmVudHMlMjBjb25jZXJ0fGVufDB8fHx8MTc2OTk2MDcwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "events concert"
+    },
+    {
+      "id": "news-5",
+      "description": "Vintage radio",
+      "imageUrl": "https://images.unsplash.com/photo-1683189400209-a076d6c375b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyYWRpbyUyMHZpbnRhZ2V8ZW58MHx8fHwxNzY5OTYwNzAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "radio vintage"
+    },
+    {
+      "id": "news-6",
+      "description": "Local market scene",
+      "imageUrl": "https://images.unsplash.com/photo-1609767768775-30f9e0319f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsb2NhbCUyMG1hcmtldHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "local market"
+    },
+    {
+      "id": "news-7",
+      "description": "Politician giving a speech",
+      "imageUrl": "https://images.unsplash.com/photo-1760823259188-6ff84558228e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb2xpdGljcyUyMHNwZWVjaHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "politics speech"
+    },
+    {
+      "id": "news-8",
+      "description": "Theatre stage",
+      "imageUrl": "https://images.unsplash.com/photo-1765062165339-51b64cd809f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjdWx0dXJlJTIwdGhlYXRyZXxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "culture theatre"
+    },
+    {
+      "id": "news-9",
+      "description": "Festival celebration",
+      "imageUrl": "https://images.unsplash.com/photo-1645125631363-01b5ea443de6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxldmVudHMlMjBmZXN0aXZhbHxlbnwwfHx8fDE3Njk5NjA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "events festival"
+    }
+  ]
 }
