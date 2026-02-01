@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/user/studio/src/app/equipe/page.tsx"],"sourcesContent":["import equipe from '@/data/equipe.json';\n\nexport default function EquipePage() {\n    return (\n        <div className=\"container mx-auto px-4 py-8\">\n            <h1 className=\"text-3xl font-bold mb-8\">Equipe</h1>\n            <div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8\">\n                {equipe.map((membro, index) => (\n                    <div key={index} className=\"bg-white rounded-lg shadow-md p-6\">\n                        <img src={membro.imageUrl} alt={membro.name} className=\"w-32 h-32 rounded-full mx-auto mb-4\" />\n                        <h2 className=\"text-xl font-bold text-center mb-2\">{membro.name}</h2>\n                        <p className=\"text-gray-600 text-center\">{membro.role}</p>\n                    </div>\n                ))}\n            </div>\n        </div>\n    );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACpB,qBACI,8OAAC;QAAI,WAAU;;0BACX,8OAAC;gBAAG,WAAU;0BAA0B;;;;;;0BACxC,8OAAC;gBAAI,WAAU;0BACV,wGAAM,CAAC,GAAG,CAAC,CAAC,QAAQ,sBACjB,8OAAC;wBAAgB,WAAU;;0CACvB,8OAAC;gCAAI,KAAK,OAAO,QAAQ;gCAAE,KAAK,OAAO,IAAI;gCAAE,WAAU;;;;;;0CACvD,8OAAC;gCAAG,WAAU;0CAAsC,OAAO,IAAI;;;;;;0CAC/D,8OAAC;gCAAE,WAAU;0CAA6B,OAAO,IAAI;;;;;;;uBAH/C;;;;;;;;;;;;;;;;AAS9B","debugId":null}}]
-}
